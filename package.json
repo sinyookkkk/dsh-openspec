@@ -1,0 +1,46 @@
+{
+  "name": "dsh-openspec",
+  "version": "1.0.0",
+  "description": "OpenSpec 2.2.0 spec-driven workflows for DeepSeek Harness: 12 openspec-* skills plus /opsx-* slash commands that accept arguments.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "skills/",
+    "commands/",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "openspec",
+    "opsx",
+    "spec-driven",
+    "sdd",
+    "workflow"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "sync:skills": "node scripts/sync-openspec.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
