@@ -17,12 +17,12 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 /** Plugin identity shown in loader diagnostics. */
-export const name = 'dsh-openspec-2x'
+export const name = 'dsh-openspec'
 /** Both registries must exist before this plugin activates. */
 export const inject = ['skills', 'commands']
 
 const ROOT = dirname(fileURLToPath(import.meta.url))
-const SOURCE = 'openspec-2x'
+const SOURCE = 'openspec'
 /** Placeholder the composer shows while it waits for command arguments. */
 const HINT = '<需求或想法 / what to build>'
 

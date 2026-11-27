@@ -1,7 +1,7 @@
 {
-  "name": "dsh-openspec-2x",
+  "name": "dsh-openspec",
   "version": "1.0.0",
-  "description": "OpenSpec 2.2.0 spec-driven workflows for DeepSeek Harness: 12 openspec-* skills plus /opsx-* slash commands that accept arguments.",
+  "description": "OpenSpec 2.2.0 spec-driven development (SDD) for DeepSeek Harness. Bundles 12 openspec-* skills (propose, explore, apply, verify, sync, archive...) plus 12 /opsx-* slash commands that accept your requirements inline. Skill and command text is generated verbatim from Fission-AI/OpenSpec 2.2.0. Requires the openspec CLI on PATH.",
   "type": "module",
   "main": "index.js",
   "exports": {

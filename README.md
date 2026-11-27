@@ -1,24 +1,25 @@
-# dsh-openspec-2x
+# dsh-openspec
 
-OpenSpec 2.2.0 的规格驱动工作流，打包成 DeepSeek Harness 插件：
+OpenSpec 2.2.0 的规格驱动工作流，打包成 DeepSeek Harness 插件。
 
-- 12 个 `openspec-*` 技能，模型可自动加载
-- 12 个 `/opsx-*` 斜杠命令，支持在命令后直接写需求
-- 技能正文和命令正文逐字来自 OpenSpec 2.2.0 的 `skills/*/SKILL.md`
+适合希望用规格驱动开发（SDD）方式做事的场景：先写清变更提案与任务清单，再按步骤实施、校验并归档，让每一步都有据可查。模型按需加载技能，人工通过斜杠命令下达指令。
+
+- 12 个 `openspec-*` 技能，模型可自动加载：propose、explore、new、continue、ff、apply、update、verify、sync、archive、bulk-archive、onboard
+- 12 个 `/opsx-*` 斜杠命令，支持在命令后直接写需求，例如 `/opsx-propose 把登录改成 JWT`
+- 技能正文和命令正文逐字来自 OpenSpec 2.2.0 的 `skills/*/SKILL.md`，不改写上游内容
 
 ## 安装
 
-```bash
-dsh plugin --profile <profile-name> add dsh-openspec-2x
-```
-
-从 GitHub 安装（当前仓库）：
+从 DSH 插件市场安装：搜索 `dsh-openspec`，或从 GitHub 安装（当前仓库）：
 
 ```bash
 dsh plugin --profile <profile-name> add github:sinyookkkk/dsh-openspec
 ```
 
 安装后重启 DSH。
+
+> npm 上已存在同名的第三方包 `dsh-openspec`，本插件不通过 npm 分发。
+> 请始终从插件市场或上面的 GitHub 地址安装，避免误装。
 
 ## 前置条件
 
