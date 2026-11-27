@@ -1,5 +1,5 @@
 {
-  "name": "dsh-openspec",
+  "name": "dsh-openspec-2x",
   "version": "1.0.0",
   "description": "OpenSpec 2.2.0 spec-driven workflows for DeepSeek Harness: 12 openspec-* skills plus /opsx-* slash commands that accept arguments.",
   "type": "module",

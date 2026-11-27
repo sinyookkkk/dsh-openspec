@@ -1,4 +1,4 @@
-# dsh-openspec
+# dsh-openspec-2x
 
 OpenSpec 2.2.0 的规格驱动工作流，打包成 DeepSeek Harness 插件：
 
@@ -9,13 +9,13 @@ OpenSpec 2.2.0 的规格驱动工作流，打包成 DeepSeek Harness 插件：
 ## 安装
 
 ```bash
-dsh plugin --profile <profile-name> add dsh-openspec
+dsh plugin --profile <profile-name> add dsh-openspec-2x
 ```
 
 从 GitHub 安装：
 
 ```bash
-dsh plugin --profile <profile-name> add github:<owner>/dsh-openspec
+dsh plugin --profile <profile-name> add github:<owner>/dsh-openspec-2x
 ```
 
 安装后重启 DSH。

@@ -17,7 +17,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 /** Plugin identity shown in loader diagnostics. */
-export const name = 'dsh-openspec'
+export const name = 'dsh-openspec-2x'
 /** Both registries must exist before this plugin activates. */
 export const inject = ['skills', 'commands']
 
